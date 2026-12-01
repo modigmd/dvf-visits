@@ -8,9 +8,9 @@
   panel.innerHTML = `<audio preload="metadata"></audio>
     <div class="mp-track"><span class="mp-brand" hidden><img class="mp-symbol" alt="" hidden><img class="mp-logo" alt=""></span>
       <div class="mp-info"><span class="mp-meeting"></span><select aria-label="Choose recording"></select></div></div>
-    <div class="mp-buttons"><button data-action="back" aria-label="Rewind 10 seconds" title="Rewind 10 seconds"><span aria-hidden="true">↶</span><b>10</b></button>
+    <div class="mp-buttons"><button data-action="back" aria-label="Rewind 10 seconds" title="Rewind 10 seconds">&minus;10s</button>
     <button data-action="play" aria-label="Play" title="Play"><i></i></button>
-    <button data-action="forward" aria-label="Forward 10 seconds" title="Forward 10 seconds"><span aria-hidden="true">↷</span><b>10</b></button>
+    <button data-action="forward" aria-label="Forward 10 seconds" title="Forward 10 seconds">+10s</button>
     <button data-action="stop" aria-label="Stop" title="Stop"><i></i></button></div>
     <div class="mp-timeline"><span class="mp-elapsed">00:00</span><input class="mp-seek" type="range" min="0" max="0" step="0.1" value="0" aria-label="Playback position"><span class="mp-total">00:00</span></div>
     <small role="status"></small>`;
